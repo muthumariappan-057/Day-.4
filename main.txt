@@ -1,0 +1,39 @@
+import { createProfileCard } from "./profileCard.js";
+import greet, { add, multiply } from "./mathUtils.js";
+
+// Profile Cards Logic
+const btn = document.getElementById("addProfile");
+const container = document.getElementById("profiles");
+
+btn.addEventListener("click", () => {
+  const name = prompt("Enter Name:");
+  const role = prompt("Enter Role:");
+
+  if (name && role) {
+    const card = createProfileCard(name, role);
+    container.appendChild(card);
+  }
+});
+
+// Math Utilities Logic
+const calcBtn = document.getElementById("calcBtn");
+const results = document.getElementById("results");
+
+calcBtn.addEventListener("click", () => {
+  const num1 = parseFloat(document.getElementById("num1").value);
+  const num2 = parseFloat(document.getElementById("num2").value);
+
+  if (!isNaN(num1) && !isNaN(num2)) {
+    const sum = add(num1, num2);
+    const product = multiply(num1, num2);
+    const greeting = greet("Muthu");
+
+    results.innerHTML = `
+      🔹 ${greeting}<br>
+      ➕ Sum: ${sum}<br>
+      ✖️ Product: ${product}
+    `;
+  } else {
+    results.textContent = "⚠️ Please enter valid numbers!";
+  }
+});

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Full Stack Day 4 - DOM + Modules</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>👨‍💻 Interactive Profile Cards</h1>
+    <p>Day 4 - DOM Manipulation + ES6 Modules</p>
+  </header>
+
+  <main>
+    <!-- Profile Section -->
+    <section id="profileSection">
+      <button id="addProfile">➕ Add Profile</button>
+      <div id="profiles"></div>
+    </section>
+
+    <!-- Math Utilities Section -->
+    <section id="mathSection">
+      <h2>🧮 Math Utilities Demo</h2>
+      <div class="math-box">
+        <label>Enter first number: </label>
+        <input type="number" id="num1">
+      </div>
+      <div class="math-box">
+        <label>Enter second number: </label>
+        <input type="number" id="num2">
+      </div>
+      <button id="calcBtn">Calculate</button>
+      <div id="results"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>💡 Built with JavaScript DOM & ES6 Modules</p>
+  </footer>
+
+  <!-- Load main.js as module -->
+  <script type="module" src="main.js"></script>
+</body>
+</html>
